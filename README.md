@@ -1,60 +1,57 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<div align="center">
 
-<p align="left">
-My name is Can and I'm a Back-end Developer based in Turkey 🇹🇷
-</p>
+# Hi, I'm Can 👋
 
-<p align="left">
-📍 <b>Location:</b> Istanbul, Turkey <br>
-💻 <b>Role:</b> Back-end Developer | Automation & AI-Focused <br>
-⏱️ <b>Experience:</b> 5+ years <br>
-🧠 <b>Focus:</b> Building scalable backend systems, automation tools, and AI-assisted solutions <br>
-🚀 <b>Mindset:</b> Product-oriented, clean code, maintainable architecture <br>
-🤝 <b>Teamwork:</b> Enjoys collaboration and building efficient, scalable systems with teams <br>
-🌱 <b>Currently learning:</b> AI systems, workflow automation, backend optimization
-</p>
+**Software Developer · Python Backend · ERP & System Integrations · On-Premise AI**
 
-<h2 align="left">About me</h2>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=640&lines=I+build+ERP+systems+from+scratch;I+connect+the+systems+companies+already+use;I+run+AI+on-premise%2C+so+data+stays+inside" alt="Typing SVG" /></a>
 
-<p align="left">
-I am a Back-end Developer with 3+ years of hands-on experience working on backend systems,
-internal tools, and automation-driven applications.
-<br><br>
-I mainly work with <b>Python, Django</b>, and backend-oriented technologies, focusing on
-<strong>automation, system integration, and AI-assisted workflows</strong>.
-I enjoy solving complex problems, optimizing processes, and building production-ready software.
-<br><br>
-I actively develop and maintain a large-scale <b>Legal Automation Platform</b>,
-where I handle end-to-end system design, backend architecture, and automation logic.
-</p>
+<a href="https://www.linkedin.com/in/can-akgunn"><img src="https://img.shields.io/badge/LinkedIn-can--akgunn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mhmtcn53xx@gmail.com"><img src="https://img.shields.io/badge/Email-mhmtcn53xx%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Location-Istanbul-E30A17?style=for-the-badge" alt="Istanbul" />
 
-<h2 align="left">I code with</h2>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jquery logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
 </div>
 
-<h2 align="left">Connect with me</h2>
+---
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/can-akg%C3%BCn-7574b624a/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://www.instagram.com/canxakg/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
-  </a>
-</div>
+### 🧑‍💻 About me
+
+- 💼 **Software Developer & IT Specialist** at Esenyel | Partners (law firm), since 2024
+- ⏱️ **3+ years** of professional software development
+- 🧩 Built the firm's ERP (**Canius**) from scratch with Django, PostgreSQL and Celery/Redis
+- 🔗 Integrations: **Dynamics 365** (OData), **SharePoint / Microsoft Graph**, bank APIs, **Kolay İK**, **Active Directory / Entra ID SSO**
+- 🤖 Offline, on-premise document Q&A: **OCR + Qdrant + Ollama** (RAG)
+- ⚙️ AI agents & automation: **n8n**, LLM APIs, **MCP**
+- 🌐 7+ client websites · 🎮 Unity game *"Don't Wake Mom"*
+
+---
+
+### ⭐ Featured
+
+| Project | What it is |
+| --- | --- |
+| [**Canius Legal Automation**](https://github.com/canxakg/canius-legal-automation-showcase) | Law practice management & ERP: cases, documents (OCR search, UYAP .udf preview), finance with 3-stage invoice approval, RBAC & audit log, integrations and on-premise AI. *Showcase, source is proprietary.* |
+
+---
+
+### 🛠️ Stack
+
+<p align="left">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft 365" />
+</p>
+
